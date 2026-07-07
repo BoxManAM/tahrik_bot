@@ -1,0 +1,14 @@
+# Секреты и credentials
+.env
+*.session
+*.session-journal
+
+# Персистентное состояние и логи (личные данные чата, id аккаунтов и т.п.)
+state/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
